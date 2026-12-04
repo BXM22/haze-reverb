@@ -1,0 +1,12 @@
+# Claude
+.claude/
+.claude-flow/
+.swarm/
+CLAUDE.md
+
+# Build output
+build/
+
+# Mac and editor
+.DS_Store
+.vscode/
